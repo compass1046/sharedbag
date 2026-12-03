@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="sharedbag"
+version="1.2.3"
+displayName="共享背包 Shared Inventory"
+authors="SharedBag Contributors"
+description="服务端所有玩家共享同一份背包（36 格 + 护甲 4 格 + 副手 1 格）、末影箱（27 格）与快捷栏选中槽，全维度共用，数据随存档持久化；默认死亡按原版全部掉落。带总开关：config/sharedbag.properties 的 enabled 或游戏内 /compass on|off|status，默认关闭（关闭时完全不介入，行为同原版），改动后重进世界生效。"
+
+[[dependencies.sharedbag]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,21.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.sharedbag]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mixins]]
+    config="sharedbag.mixins.json"
